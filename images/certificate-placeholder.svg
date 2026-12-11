@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="566" viewBox="0 0 800 566" fill="none">
+  <rect width="800" height="566" fill="#F3F4F6"/>
+  <rect x="44" y="38" width="712" height="490" rx="8" fill="#FFFFFF" stroke="#CAD1E0" stroke-width="3"/>
+  <rect x="62" y="56" width="676" height="454" rx="4" stroke="#DCE2EF" stroke-width="2"/>
+  <path d="M284 146H516" stroke="#CAD1E0" stroke-width="8" stroke-linecap="round"/>
+  <path d="M232 183H568" stroke="#E1E5ED" stroke-width="6" stroke-linecap="round"/>
+  <path d="M265 207H535" stroke="#E1E5ED" stroke-width="6" stroke-linecap="round"/>
+  <path d="M294 231H506" stroke="#E1E5ED" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="400" cy="330" r="48" fill="#EEF1F8" stroke="#CAD1E0" stroke-width="3"/>
+  <path d="M400 300L409 321L432 323L415 339L420 362L400 350L380 362L385 339L368 323L391 321L400 300Z" fill="#9AA7C0"/>
+  <path d="M315 411H485" stroke="#E1E5ED" stroke-width="6" stroke-linecap="round"/>
+  <text x="400" y="474" fill="#59657D" font-family="Arial, sans-serif" font-size="18" text-anchor="middle">Tambahkan gambar sertifikat</text>
+</svg>
