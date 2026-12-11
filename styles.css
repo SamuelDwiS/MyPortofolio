@@ -194,6 +194,14 @@ nav .right a span {
   border: 1px solid #dfe1e5;
   border-radius: 14px;
   background-color: #fff;
+  transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+}
+
+.project-card:hover,
+.certificate-card:hover {
+  transform: translateY(-5px);
+  border-color: #c9d2e8;
+  box-shadow: 0 14px 30px rgb(26 28 32 / 10%);
 }
 
 .project-image {
@@ -255,10 +263,22 @@ nav .right a span {
   display: flex;
   align-items: center;
   justify-content: center;
+  width: 100%;
   aspect-ratio: 1.414 / 1;
   overflow: hidden;
   padding: 14px;
+  border: 0;
   background-color: #f3f4f6;
+}
+
+.certificate-preview {
+  cursor: zoom-in;
+}
+
+.certificate-preview:focus-visible,
+.certificate-dialog-close:focus-visible {
+  outline: 3px solid var(--link-color);
+  outline-offset: -3px;
 }
 
 .certificate-image img {
@@ -266,6 +286,76 @@ nav .right a span {
   width: 100%;
   height: 100%;
   object-fit: contain;
+}
+
+.certificate-dialog {
+  width: min(94vw, 1100px);
+  max-width: none;
+  max-height: 92vh;
+  margin: auto;
+  padding: 20px;
+  overflow: auto;
+  border: 1px solid #dfe1e5;
+  border-radius: 14px;
+  background-color: #fff;
+  color: var(--text-color);
+  box-shadow: 0 24px 80px rgb(0 0 0 / 28%);
+}
+
+.certificate-dialog::backdrop {
+  background-color: rgb(17 21 29 / 78%);
+  backdrop-filter: blur(3px);
+}
+
+.certificate-dialog-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  margin-bottom: 16px;
+}
+
+.certificate-dialog-header h2 {
+  font-size: 20px;
+}
+
+.certificate-dialog-caption {
+  margin-top: 4px;
+  color: #555b66;
+  font-size: 14px;
+}
+
+.certificate-dialog-close {
+  display: grid;
+  flex: 0 0 44px;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 50%;
+  background-color: #eef1f8;
+  color: var(--text-color);
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.certificate-dialog-image {
+  display: block;
+  width: 100%;
+  max-height: calc(92vh - 110px);
+  object-fit: contain;
+  background-color: #f3f4f6;
+}
+
+html.js .reveal-item {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity .65s ease, transform .65s cubic-bezier(.2, .7, .2, 1);
+}
+
+html.js .reveal-item.is-visible {
+  opacity: 1;
+  transform: translateY(0);
 }
 
 /* SECTION 4: Contact */
@@ -482,5 +572,31 @@ nav .right a span {
 
   .footer-bottom {
     margin-top: 14px;
+  }
+
+  .certificate-dialog {
+    padding: 14px;
+  }
+
+  .certificate-dialog-header h2 {
+    font-size: 17px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+  }
+
+  .project-card:hover,
+  .certificate-card:hover {
+    transform: none;
   }
 }

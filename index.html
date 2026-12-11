@@ -15,6 +15,7 @@
     crossorigin="anonymous" referrerpolicy="no-referrer" />
 
   <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 
   <title>Portfolio</title>
 </head>
@@ -242,9 +243,10 @@
       <div class="certificate-grid"> 
 
         <article class="certificate-card">
-          <div class="certificate-image">
-            <img src="images/certificate/Serifikat-Finalis-Lomba-Prototipe-UGM-FAPET.jpg" alt="Placeholder gambar sertifikat">
-          </div>
+          <button class="certificate-image certificate-preview" type="button"
+            aria-label="Lihat sertifikat: Sertifikat Finalis Lomba Prototype UGM">
+            <img src="images/certificate/Serifikat-Finalis-Lomba-Prototipe-UGM-FAPET.jpg" alt="Sertifikat Finalis Lomba Prototype UGM">
+          </button>
           <div class="certificate-card-content">
             <h3>Sertifikat Finalis Lomba Prototype UGM</h3>
             <p>Fakultas Peternakan Universitas Gajah Mada <span aria-hidden="true">&middot;</span> 2026</p>
@@ -252,9 +254,10 @@
         </article>
 
         <article class="certificate-card">
-          <div class="certificate-image">
-            <img src="images/certificate/MySkill-UIUX.png" alt="Placeholder gambar sertifikat">
-          </div>
+          <button class="certificate-image certificate-preview" type="button"
+            aria-label="Lihat sertifikat: Sertifikat UI UX Design Introduction">
+            <img src="images/certificate/MySkill-UIUX.png" alt="Sertifikat UI UX Design Introduction dari MySkill">
+          </button>
           <div class="certificate-card-content">
             <h3>Sertifikat UI UX Design Introduction</h3>
             <p>PT LINIMUDA INSPIRASI NEGERI <span aria-hidden="true">&middot;</span> 2026</p>
@@ -262,9 +265,10 @@
         </article>
 
         <article class="certificate-card">
-          <div class="certificate-image">
-            <img src="images/certificate/FreeCodeCamp-Csharp-with-Microsoft.png" alt="Placeholder gambar sertifikat">
-          </div>
+          <button class="certificate-image certificate-preview" type="button"
+            aria-label="Lihat sertifikat: Foundational C# with Microsoft">
+            <img src="images/certificate/FreeCodeCamp-Csharp-with-Microsoft.png" alt="Foundational C# with Microsoft certificate">
+          </button>
           <div class="certificate-card-content">
             <h3>Foundational C# with Microsoft</h3>
             <p>FreeCodeCamp <span aria-hidden="true">&middot;</span> 2026</p>
@@ -272,9 +276,10 @@
         </article>
 
         <article class="certificate-card">
-          <div class="certificate-image">
-            <img src="images/certificate/Google-AI-Asean-Certificate.png" alt="Placeholder gambar sertifikat">
-          </div>
+          <button class="certificate-image certificate-preview" type="button"
+            aria-label="Lihat sertifikat: Google AI Asean">
+            <img src="images/certificate/Google-AI-Asean-Certificate.png" alt="Google AI ASEAN certificate">
+          </button>
           <div class="certificate-card-content">
             <h3>Google AI Asean</h3>
             <p>Asean Foundation <span aria-hidden="true">&middot;</span> 2026</p>
@@ -282,9 +287,10 @@
         </article>
 
         <article class="certificate-card">
-          <div class="certificate-image">
-            <img src="images/certificate/SAP01 - SAP Overview.png" alt="Placeholder gambar sertifikat">
-          </div>
+          <button class="certificate-image certificate-preview" type="button"
+            aria-label="Lihat sertifikat: Sertifikat SAP Overview">
+            <img src="images/certificate/SAP01 - SAP Overview.png" alt="Sertifikat SAP Overview">
+          </button>
           <div class="certificate-card-content">
             <h3>Sertifikat SAP Overview</h3>
             <p>PT HARFAN TRIMEGAH (EDUGATE) <span aria-hidden="true">&middot;</span> 2025</p>
@@ -292,9 +298,10 @@
         </article>
 
         <article class="certificate-card">
-          <div class="certificate-image">
-            <img src="images/certificate/Oracle Database Gym-Database Foundation.png" alt="Placeholder gambar sertifikat">
-          </div>
+          <button class="certificate-image certificate-preview" type="button"
+            aria-label="Lihat sertifikat: Oracle Dev Gym Database Foundation">
+            <img src="images/certificate/Oracle Database Gym-Database Foundation.png" alt="Oracle Dev Gym Database Foundation certificate">
+          </button>
           <div class="certificate-card-content">
             <h3>Oracle Dev Gym Database Foundation</h3>
             <p>Oracle <span aria-hidden="true">&middot;</span> 2026</p>
@@ -302,9 +309,10 @@
         </article>
 
         <article class="certificate-card">
-          <div class="certificate-image">
-            <img src="images/certificate/Vercel-React-Foundation.png" alt="Placeholder gambar sertifikat">
-          </div>
+          <button class="certificate-image certificate-preview" type="button"
+            aria-label="Lihat sertifikat: React Foundation for Next.Js">
+            <img src="images/certificate/Vercel-React-Foundation.png" alt="React Foundation for Next.js certificate dari Vercel">
+          </button>
           <div class="certificate-card-content">
             <h3>React Foundation for Next.Js</h3>
             <p>Vercel <span aria-hidden="true">&middot;</span> 2026</p>
@@ -340,6 +348,19 @@
       </div>
     </section>
   </main>
+
+  <dialog class="certificate-dialog" aria-labelledby="certificate-dialog-title">
+    <div class="certificate-dialog-header">
+      <div>
+        <h2 id="certificate-dialog-title"></h2>
+        <p class="certificate-dialog-caption"></p>
+      </div>
+      <button class="certificate-dialog-close" type="button" aria-label="Tutup gambar sertifikat">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+    </div>
+    <img class="certificate-dialog-image" src="" alt="">
+  </dialog>
 
   <footer class="site-footer">
     <div class="footer-inner">
